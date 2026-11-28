@@ -1,0 +1,10 @@
+{
+  "domains": [],
+  "words": [],
+  "audio": {
+    "sabah": "https://github.com/fady-mostafa-omar/thabat/releases/latest/download/sabah.mp3",
+    "masaa": "https://github.com/fady-mostafa-omar/thabat/releases/latest/download/masaa.mp3",
+    "baqarah": "https://server7.mp3quran.net/basit/Almusshaf-Al-Mojawwad/002.mp3",
+    "wamatilk": ""
+  }
+}
