@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.6",
+  "versionCode": 17,
+  "versionName": "1.0.7",
   "apks": {
-    "oplus": { "url": "https://github.com/fady-mostafa-omar/thabat/releases/download/v1.0.6/thabat-test.apk", "sha256": "7b53813717b91ed65362e1ebfcb164ad14571ea25460dc1d1351e5e1191576cb" },
-    "oplus-test": { "url": "https://github.com/fady-mostafa-omar/thabat/releases/download/v1.0.6/thabat-test.apk", "sha256": "7b53813717b91ed65362e1ebfcb164ad14571ea25460dc1d1351e5e1191576cb" }
+    "oplus": { "url": "https://github.com/fady-mostafa-omar/thabat/releases/download/v1.0.7/thabat-test.apk", "sha256": "2a16c96c0d170186901033027111ec8b06f5433cc6e12311f35834b263666438" },
+    "oplus-test": { "url": "https://github.com/fady-mostafa-omar/thabat/releases/download/v1.0.7/thabat-test.apk", "sha256": "2a16c96c0d170186901033027111ec8b06f5433cc6e12311f35834b263666438" }
   }
 }
